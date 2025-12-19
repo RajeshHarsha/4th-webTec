@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?xml-stylesheet type="text/css" href="library.css" ?>
+<!DOCTYPE Catalog SYSTEM "catalog.dtd">
+<Catalog>
+    <Book>
+     <Title>XML Bible</Title>
+     <Author>Winston</Author>
+     <Publication>Wiely</Publication>
+     <Edition>Fifth Edition</Edition>
+     <ISBN>0-7645-4760-7</ISBN>
+     <Price>$40.5</Price >
+    </Book>
+    <Book>
+     <Title>XML Bible</Title>
+     <Author>Winston</Author>
+     <Publication>Wiely</Publication>
+     <Edition>Fifth Edition</Edition>
+     <ISBN>0-7645-4760-7</ISBN>
+     <Price>$40.5</Price >
+    </Book>
+    <Book>
+     <Title>XML Bible</Title>
+     <Author>Winston</Author>
+     <Publication>Wiely</Publication>
+     <Edition>Fifth Edition</Edition>
+     <ISBN>0-7645-4760-7</ISBN>
+     <Price>$40.5</Price >
+    </Book>
+</Catalog>

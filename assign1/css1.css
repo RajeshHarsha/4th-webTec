@@ -1,0 +1,18 @@
+body{
+    
+}
+.head{
+    background-color: #22cc22;
+    text-align: center;
+    padding: 4px;   
+
+}
+.box{
+    
+    position: relative;
+    width: 320px;
+    padding: 10px;
+    margin: 0; 
+    display: inline-block;
+    text-align: center;
+}

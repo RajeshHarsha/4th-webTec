@@ -1,0 +1,61 @@
+<html>
+    <head>
+       <title>side page</title>
+        <link rel="stylesheet" type="text/css" href="css2.css">
+        <style>
+            body{
+                text-align: center;
+                
+            }
+        </style>
+                  <script>
+                    function login(){
+                var u1="sampath";
+                var u2="saisampath";
+                var u3,u4;
+                u3=document.f1.tab1.value;
+                u4=document.f1.tab2.value;
+                
+                if((u1==u3)&&(u2==u4))
+                window.alert("User id and Password correct");
+                else
+                if(!(u1==u3)&&(u2==u4))
+                window.alert("user id incorrect");
+                if((u1==u3)&&!(u2==u4))
+                window.alert("Password incorrect");
+                else
+                if(!(u1==u3)&&!(u2==u4))
+                window.alert("Both User id and Password incorrect");
+                    }
+                </script>
+                 <br>
+    </head>
+    <body style="align-self: center;" >
+        <div class="tabs">
+        <ul>
+            <li><a href="http://aietta.ac.in/" >Home</a></li>
+            <li><a href="login.html" id="onlink">Login</a></li>
+            <li><a href="biodata.html" >Catalogue</a></li>
+            <li><a href="ctt.html" >Add to cart</a></li>
+            <li><a href="register1.html">Registeration Form</a></li>
+        </ul>
+        </div>
+        <div class="content">
+            <div class="table1">     
+            </div>
+                <form name="f1" onsubmit="login()" >  
+                    <table border="2" align="center">
+                        <tr><td>Username:</td><td><input type="text" name="tab1"></td></tr>
+                        <tr><td>Password:</td><td><input type="password" name="tab2"></td></tr>
+                        <br>
+                        <tr>
+                        <td  align="center" colspan="2"><input type="submit" value="submit" ></td>
+                        </tr>
+                    </table>
+                           
+                    </form> 
+        </div>
+        
+
+    </body>
+</html>
